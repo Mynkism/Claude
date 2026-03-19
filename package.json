@@ -1,0 +1,11 @@
+{
+  "name": "owl-listener-plugin",
+  "version": "1.0.0",
+  "description": "A lightweight OWL (Observer With Listener) plugin for event-driven architectures",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test tests/owl-listener.test.js"
+  },
+  "keywords": ["owl", "observer", "listener", "plugin", "event", "pubsub"],
+  "license": "MIT"
+}
